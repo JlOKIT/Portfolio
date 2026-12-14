@@ -1,0 +1,15 @@
+{
+  "name": "maximink-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Портфолио веб-разработчика Максим Инк",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
